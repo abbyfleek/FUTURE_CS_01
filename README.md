@@ -1,5 +1,5 @@
 # FUTURE_CS_01
-External Vulnerability Assessment – www.kilimall.com
+External Vulnerability Assessment – www.kilimall.co.ke
 Description
 
 This project contains the results of an External Vulnerability Assessment performed on the e-commerce website abigael.com. The goal of the assessment was to identify security weaknesses that could be exploited by external attackers and recommend ways to improve the site's security.
@@ -18,7 +18,7 @@ Shopping cart and checkout process
 
 Web security headers and cookies
 
-Internal systems, databases, and third-party services were not tested.
+Internal systems, databases and third-party services were not tested.
 
 Tools Used
 
@@ -42,11 +42,11 @@ Information disclosure risks
 
 Cross-domain JavaScript inclusion
 
-Each vulnerability is documented with its severity level, description, evidence, and recommendation.
+Each vulnerability is documented with its severity level, description, evidence and recommendation.
 
 Purpose
 
-The purpose of this report is to help improve the security posture of abigael.com by identifying risks and suggesting remediation steps.
+The purpose of this report is to help improve the security posture of www.kilimall.co.ke by identifying risks and suggesting remediation steps.
 
 Author
 
